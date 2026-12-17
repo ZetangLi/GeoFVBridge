@@ -1,12 +1,10 @@
 # Examples
 
-The example cases in this directory were created by the GeoFVBridge author and
-are distributed under the repository's MIT license. They preserve successive
-stages of the mesh-to-simulation workflow so that inputs and outputs can be
-examined independently.
+The GeoFVBridge examples preserve intermediate stages so readers can inspect inputs and outputs independently. See the [manuscript guide](../reproducibility/README.md) for instructions. External benchmark and field data retain their source attribution and applicable terms. See the [FluidFlower data notes](eg_Ff006/4_comparison/README.md) and [FORGE record](../reproducibility/forge/README.md).
 
 | Directory | Model |
 |---|---|
+| `synthetic` | Two-prism CLI, Python and batch examples from Appendix A.9. |
 | `eg_3d004` | Three-dimensional geological volume with fracture and boundary physical groups. |
 | `eg_Ff006` | Two-dimensional FluidFlower cross-section with material physical groups. |
 
@@ -18,7 +16,7 @@ examined independently.
   HDF5, summary JSON, VTU, cell mapping, and export manifest files.
 - `3_run` contains TOUGH-readable inputs and the corresponding run and extracted
   result files. The TOUGH solver executable is not included.
-- `4_comparison` contains benchmark and simulation-data comparison outputs and
+- `4_comparison` contains mass calculations, comparison scripts, reference curves, plots and the validation report and
   is present only for `eg_Ff006`.
 
 Raw `flow.out` and extracted `.dat` result files are stored with Git LFS. Run

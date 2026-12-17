@@ -1,0 +1,111 @@
+{
+  "status": "pass",
+  "generated_at_utc": "2026-07-16T07:05:59.567340+00:00",
+  "config_has_only_relative_paths": true,
+  "enabled_figure_count": 6,
+  "png_count": 6,
+  "pdf_count": 6,
+  "simulation_standard_rows": 114,
+  "experimental_standard_rows": 2524,
+  "benchmark_standard_rows": 4083,
+  "benchmark_total_gas_rows": 1879,
+  "comparison_plot_rows": 4161,
+  "all_reference_series_line_only": true,
+  "all_simulation_series_have_markers": true,
+  "benchmark_legend_layouts_valid": true,
+  "mobile_only_plots_disabled": true,
+  "png_checks": [
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/BoxA_dissolved_vs_benchmark_Fig16.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    },
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/BoxA_free_phase_vs_benchmark_Fig16_mobile_plus_immobile.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    },
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/BoxA_upper_ESF_total_vs_benchmark_Fig16_seal.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    },
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/BoxB_dissolved_vs_benchmark_Fig17.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    },
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/BoxB_free_phase_vs_benchmark_Fig17_mobile_plus_immobile.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    },
+    {
+      "width_px": 3300,
+      "height_px": 2400,
+      "x_pixels_per_meter": 23622,
+      "y_pixels_per_meter": 23622,
+      "unit_is_meter": true,
+      "path": "4_comparison/figures/benchmark/Domain_total_CO2_vs_benchmark_Fig13.png",
+      "valid_dimensions": true,
+      "valid_600_dpi_metadata": true
+    }
+  ],
+  "pdf_checks": [
+    {
+      "path": "4_comparison/figures/benchmark/BoxA_dissolved_vs_benchmark_Fig16.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 23366
+    },
+    {
+      "path": "4_comparison/figures/benchmark/BoxA_free_phase_vs_benchmark_Fig16_mobile_plus_immobile.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 33810
+    },
+    {
+      "path": "4_comparison/figures/benchmark/BoxA_upper_ESF_total_vs_benchmark_Fig16_seal.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 19291
+    },
+    {
+      "path": "4_comparison/figures/benchmark/BoxB_dissolved_vs_benchmark_Fig17.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 25263
+    },
+    {
+      "path": "4_comparison/figures/benchmark/BoxB_free_phase_vs_benchmark_Fig17_mobile_plus_immobile.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 15615
+    },
+    {
+      "path": "4_comparison/figures/benchmark/Domain_total_CO2_vs_benchmark_Fig13.pdf",
+      "valid_pdf_header": true,
+      "size_bytes": 12616
+    }
+  ]
+}

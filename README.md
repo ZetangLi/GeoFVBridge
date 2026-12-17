@@ -194,6 +194,10 @@ and 2-D FluidFlower workflow, or [synthetic examples](examples/synthetic/README.
 for a small generated mesh. Bundled simulation results are historical examples;
 they were not recomputed for v1.1.2.
 
+### Reproduce the manuscript examples
+
+Use the [English guide](reproducibility/README.md) or [中文教程](reproducibility/tutorial.zh-CN.md) for the Appendix A.9 examples, FluidFlower post-processing, timings and Utah FORGE records. These supplementary materials accompany the v1.1.2 software and were added after the software release. From this checkout run `python reproducibility/check_tables.py` for a quick check without a solver.
+
 ## 5. Supported scope and numerical conventions
 
 - Gmsh 2.2 and 4.1 input is read through `meshio`.

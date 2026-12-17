@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "paths": {
+    "simulation_dir": "4_comparison/simulation_data",
+    "reference_root": "4_comparison/reference_data",
+    "output_dir": "4_comparison"
+  },
+  "simulation_files": {
+    "summary": "mass_evolution_summary.csv",
+    "upper_esf": "BoxA_upper_ESF_mass_evolution.csv"
+  },
+  "reference_files": {
+    "experiment_fig4": "Fig4_mobile_gas_BoxA/data/Fig4_mobile_gas_raw_long.csv",
+    "experiment_fig5": "Fig5_dissolved_CO2_BoxA_BoxB/data/Fig5_dissolved_CO2_combined_long.csv",
+    "experiment_fig6": "Fig6_CO2_in_ESF_seal_BoxA/data/Fig6_CO2_ESF_BoxA_combined_long.csv",
+    "benchmark_fig13": "Fig13_total_CO2_mass_domain/data/Fig13_vector_path_raw_long.csv",
+    "benchmark_fig16": "Fig16_CO2_phase_distribution_BoxA/data/Fig16_vector_path_raw_long.csv",
+    "benchmark_fig17": "Fig17_CO2_phase_distribution_BoxB/data/Fig17_vector_path_raw_long.csv"
+  },
+  "columns": {
+    "simulation": {
+      "region": "region",
+      "time": "time_h",
+      "dissolved": "dissolved_g",
+      "free_phase": "gas_g",
+      "total": "total_g"
+    },
+    "upper_esf": {
+      "time": "time_h",
+      "dissolved": "dissolved_CO2_g",
+      "free_phase": "free_phase_CO2_g",
+      "total": "total_CO2_g"
+    },
+    "experiment_fig4": {
+      "series": "run",
+      "time": "time_h",
+      "mass": "mobile_gas_mass_box_a_g"
+    },
+    "experiment_fig5": {
+      "series": "run",
+      "region": "region",
+      "time": "time_h",
+      "mass": "dissolved_co2_mass_g"
+    },
+    "experiment_fig6": {
+      "series": "run",
+      "time": "time_h",
+      "mass": "co2_mass_in_esf_boxA_g"
+    },
+    "benchmark": {
+      "series": "group",
+      "metric": "metric",
+      "time": "time_h",
+      "mass": "mass_g"
+    }
+  },
+  "benchmark_metrics": {
+    "total": "total_CO2_mass",
+    "mobile": "mobile_gaseous_CO2",
+    "immobile": "immobile_gaseous_CO2",
+    "dissolved": "dissolved_CO2",
+    "seal": "CO2_in_seal_facies"
+  },
+  "style": {
+    "width_in": 5.5,
+    "height_in": 4.0,
+    "dpi": 600,
+    "font_family": "Arial, Helvetica, DejaVu Sans, sans-serif",
+    "simulation_colors": {
+      "total": "#D6604D",
+      "free_phase": "#1B7837",
+      "dissolved": "#2166AC"
+    },
+    "experiment_colors": {
+      "C1": "#4E79A7",
+      "C2": "#F28E2B",
+      "C3": "#59A14F",
+      "C4": "#E15759",
+      "C5": "#B07AA1"
+    },
+    "benchmark_colors": {
+      "Austin": "#4E79A7",
+      "CSIRO": "#F28E2B",
+      "Delft-DARSim": "#E15759",
+      "Delft-DARTS": "#76B7B2",
+      "Heriot-Watt": "#59A14F",
+      "LANL": "#EDC948",
+      "Melbourne": "#B07AA1",
+      "Stanford": "#FF9DA7",
+      "Stuttgart": "#9C755F"
+    }
+  },
+  "figures": [
+    {
+      "id": "exp_boxa_free_vs_fig4_mobile",
+      "category": "experiment",
+      "filename": "BoxA_free_phase_vs_experiment_Fig4_mobile",
+      "title": "Box A Free-Phase CO2 vs Experimental Mobile Gas",
+      "legend_columns": 3,
+      "enabled": false
+    },
+    {
+      "id": "exp_boxa_dissolved_vs_fig5",
+      "category": "experiment",
+      "filename": "BoxA_dissolved_vs_experiment_Fig5",
+      "title": "Box A Dissolved CO2 vs Experimental Data",
+      "legend_columns": 3,
+      "enabled": false
+    },
+    {
+      "id": "exp_boxb_dissolved_vs_fig5",
+      "category": "experiment",
+      "filename": "BoxB_dissolved_vs_experiment_Fig5",
+      "title": "Box B Dissolved CO2 vs Experimental Data",
+      "legend_columns": 3,
+      "enabled": false
+    },
+    {
+      "id": "exp_boxa_esf_total_vs_fig6",
+      "category": "experiment",
+      "filename": "BoxA_upper_ESF_total_vs_experiment_Fig6",
+      "title": "Box A Upper ESF CO2 vs Experimental Data",
+      "legend_columns": 3,
+      "enabled": false
+    },
+    {
+      "id": "bench_domain_total_vs_fig13",
+      "category": "benchmark",
+      "filename": "Domain_total_CO2_vs_benchmark_Fig13",
+      "title": "Total CO2 in the Entire Domain",
+      "legend_columns": 5,
+      "enabled": true
+    },
+    {
+      "id": "bench_boxa_free_vs_fig16_total_gas",
+      "category": "benchmark",
+      "filename": "BoxA_free_phase_vs_benchmark_Fig16_mobile_plus_immobile",
+      "title": "Gaseous CO2 in Box A",
+      "legend_columns": 5,
+      "enabled": true
+    },
+    {
+      "id": "bench_boxa_free_vs_fig16_mobile",
+      "category": "benchmark",
+      "filename": "BoxA_free_phase_vs_benchmark_Fig16_mobile_only",
+      "title": "Box A Free-Phase CO2 vs Benchmark Mobile Gas",
+      "legend_columns": 5,
+      "enabled": false
+    },
+    {
+      "id": "bench_boxa_dissolved_vs_fig16",
+      "category": "benchmark",
+      "filename": "BoxA_dissolved_vs_benchmark_Fig16",
+      "title": "Dissolved CO2 in Box A",
+      "legend_columns": 5,
+      "enabled": true
+    },
+    {
+      "id": "bench_boxa_esf_total_vs_fig16_seal",
+      "category": "benchmark",
+      "filename": "BoxA_upper_ESF_total_vs_benchmark_Fig16_seal",
+      "title": "CO2 in the Upper ESF of Box A",
+      "legend_columns": 5,
+      "enabled": true
+    },
+    {
+      "id": "bench_boxb_free_vs_fig17_total_gas",
+      "category": "benchmark",
+      "filename": "BoxB_free_phase_vs_benchmark_Fig17_mobile_plus_immobile",
+      "title": "Gaseous CO2 in Box B",
+      "legend_columns": 5,
+      "enabled": true
+    },
+    {
+      "id": "bench_boxb_free_vs_fig17_mobile",
+      "category": "benchmark",
+      "filename": "BoxB_free_phase_vs_benchmark_Fig17_mobile_only",
+      "title": "Box B Free-Phase CO2 vs Benchmark Mobile Gas",
+      "legend_columns": 5,
+      "enabled": false
+    },
+    {
+      "id": "bench_boxb_dissolved_vs_fig17",
+      "category": "benchmark",
+      "filename": "BoxB_dissolved_vs_benchmark_Fig17",
+      "title": "Dissolved CO2 in Box B",
+      "legend_columns": 5,
+      "enabled": true
+    }
+  ]
+}
