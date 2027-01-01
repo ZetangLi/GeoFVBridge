@@ -19,13 +19,11 @@ import shutil
 import struct
 import subprocess
 import sys
-import tempfile
 import zlib
 from collections import defaultdict
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
-
 
 X_MIN = 0.0
 X_MAX = 120.0

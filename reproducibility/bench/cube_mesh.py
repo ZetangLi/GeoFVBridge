@@ -2,6 +2,7 @@
 import itertools
 from time import perf_counter as T
 
+
 def cube(n,path):
     # Kuhn triangulation; each of the six coordinate orders gives one tet.
     t=T()
@@ -26,9 +27,12 @@ def cube(n,path):
             for u,v,w in orders:
                 b=a+stride[u]
                 c=d-stride[w]
-                if origin[u]==n-1: surf.append((3+2*u,b,c,d))
-                if origin[w]==0: surf.append((2+2*w,a,b,c))
-                if (u-v)*(v-w)*(w-u)<0: b,c=c,b
+                if origin[u]==n-1:
+                    surf.append((3+2*u,b,c,d))
+                if origin[w]==0:
+                    surf.append((2+2*w,a,b,c))
+                if (u-v)*(v-w)*(w-u)<0:
+                    b,c=c,b
                 count+=1
                 f.write(f'{count} 4 2 1 1 {a} {b} {c} {d}\n')
         for tag,x,y,z in surf:

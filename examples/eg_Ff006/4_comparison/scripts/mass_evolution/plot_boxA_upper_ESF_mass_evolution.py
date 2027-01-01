@@ -22,9 +22,7 @@ from tkinter import Tk, filedialog
 
 import matplotlib.pyplot as plt
 import numpy as np
-
 import plot_mass_evolution as base
-
 
 BOX_A_BOUNDS = (1.1, 2.8, 0.0, 0.6)
 ESF_MATERIAL = "ROESF"

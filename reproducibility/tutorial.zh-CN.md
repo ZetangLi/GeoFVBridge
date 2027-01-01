@@ -63,4 +63,8 @@ python reproducibility/check_tables.py --curves replay_flow/4_comparison/data/co
 
 ## 5　查看性能、裂隙及 FORGE 材料
 
-表 5 的原始计时在 bench/raw.csv，复测命令见[英文教程](README.md)。表 C.1 选择 aperture/mesh_trials.csv 的前六个指定案例，按低正交性连接数除以相应的连接总数。FORGE 使用 f085 行。第 5.6 节的网络选择、边界条件、三次计时和 6、24、72 h 的运移统计见 [forge](forge/README.md)。原始场地数据从论文所引 DOI 获取。
+表 5 的七组网格采用 ASCII MSH 2.2 格式，在同一个性能核上轮换顺序、串行计时。每组取三次符合预设负载条件的结果，报告耗时中位数和范围，以及峰值工作集中位数。[全部 28 次记录](bench/attempts.csv)中有 7 次未达到进程 CPU 时间占比要求，补测后得到 [21 次入选记录](bench/raw.csv)。[统计汇总](bench/summary.csv)和[表 5 数值](bench/table5.csv)可用仓库根目录的 `python reproducibility/check_tables.py` 核对。
+
+复测使用本次检出版本和 Python 3.12。先按[英文指南](README.md#measure-conversion-time-on-windows)安装依赖，运行 `python reproducibility/bench/time_conversion.py --verify-inputs` 校验七份网格。Windows 下使用 `python reproducibility/bench/time_conversion.py --core 6 --runs 3 --output new_timings.csv` 完整复测。请将 6 换成本机可用的性能核逻辑编号。输出文件必须为新文件。程序会等待空闲时段，详见[计时条件](bench/README.md)。本地实测速度会随机器和负载变化。
+
+表 C.1 选择 aperture/mesh_trials.csv 的前六个指定案例，按低正交性连接数除以相应的连接总数。FORGE 使用 f085 行。第 5.6 节的网络选择、边界条件、三次计时和 6、24、72 h 的运移统计见 [forge](forge/README.md)。原始场地数据从论文所引 DOI 获取。

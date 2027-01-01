@@ -2,7 +2,7 @@
 
 [中文教程](tutorial.zh-CN.md) · [FluidFlower replay](../examples/eg_Ff006/4_comparison/README.md) · [FORGE data guide](forge/README.md)
 
-The examples target [GeoFVBridge v1.1.2](https://github.com/ZetangLi/GeoFVBridge/tree/v1.1.2). Use a checkout **containing this guide** for the extra scripts and records. The historical tag alone predates these additions. The original case results and performance measurements retain their original provenance. New timings vary with hardware and system load.
+The examples target [GeoFVBridge v1.1.2](https://github.com/ZetangLi/GeoFVBridge/tree/v1.1.2). Use a checkout **containing this guide** for the extra scripts and records. The historical tag alone predates these additions. The seven Table 5 meshes were timed together using ASCII MSH 2.2. New timings vary with hardware and system load.
 
 ## Start with the published numbers
 
@@ -17,7 +17,7 @@ The last line should read `PASS`. For Table 9 the columns are this study, median
 | Manuscript | Inputs or records | What can be checked |
 |---|---|---|
 | Tables 2 and 4 | [Three-prism mesh and geometry](geometry/) | Nodes, cells, face pairs, exterior labels and archived geometry errors. Select generation revision and stage native for Table 4. |
-| Section 3.3 and Table 5 | [Timing records](bench/) | Median, minimum and maximum across three runs for six meshes. A separate driver measures new runs. |
+| Section 3.3 and Table 5 | [Timing records](bench/) | Three accepted runs for each of seven meshes. All 28 attempts and the selection criteria are available. |
 | Section 4.3 and Table 9 | [FluidFlower workflow](../examples/eg_Ff006/4_comparison/) | Phase inventories, six comparison plots, 72 h interpolation and validation report. |
 | Sections 5.1–5.5 | [Three-fracture example](../examples/eg_3d004/) | Input, converted model and historical solver files. |
 | Section 5.6 and Table 12 | [FORGE selection and summaries](forge/) | Fracture counts, intersections, conversion statistics and dissolved CO₂ time series. |
@@ -57,11 +57,12 @@ Start `python -m geofvbridge`. Import a mesh from `1_msh`, check its physical gr
 
 ## Measure conversion time on Windows
 
-Install psutil and choose a new CSV filename. Run from the repository root.
+For the [seven Table 5 cases](bench/README.md), use Python 3.12 and the source in this checkout. Check input hashes before starting a new run.
 
 ```powershell
-python -m pip install psutil
-python reproducibility/bench/time_conversion.py --cases Ff006 eg3d004 cube10 cube16 cube24 cube32 --runs 3 --output new_timings.csv
+python -m pip install numpy==2.3.3 meshio==5.3.5 h5py==3.14.0 psutil==7.0.0
+python reproducibility/bench/time_conversion.py --verify-inputs
+python reproducibility/bench/time_conversion.py --core 6 --runs 3 --output new_timings.csv
 ```
 
-Each conversion runs in a fresh process. The timer includes reading, conversion and saving. It excludes mesh generation, imports and the separate readback. Peak working set includes process startup through saving. The archived table uses [raw records](bench/raw.csv). Compare cell, face and connection counts before interpreting time differences.
+Select a performance core available on your computer. The paper used logical CPU 6 on its test machine. The driver records every attempt in a new file. Compare the [accepted measurements](bench/raw.csv) with the [complete attempt log](bench/attempts.csv) and the [reported values](bench/table5.csv). The Utah FORGE timing mesh is bundled in compressed form. Timings exclude input preparation and independent readback.

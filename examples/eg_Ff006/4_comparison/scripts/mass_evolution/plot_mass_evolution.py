@@ -20,17 +20,18 @@ Box 定义:
 """
 
 import csv
-import re
 import os
+import re
 import sys
 from pathlib import Path
 from tkinter import Tk, filedialog
 
-import numpy as np
 import matplotlib
+import numpy as np
+
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import matplotlib as mpl
+import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 # ============================================================
@@ -281,9 +282,6 @@ def match_mesh_to_flow(mesh_names, mesh_x, mesh_z, flow_x, flow_z):
     MESH 中可能包含边界网格 (INC) 等不在 flow 数据中的网格。
     通过坐标匹配找到 flow 数据中每个节点对应的 MESH 索引。
     """
-    n_flow = len(flow_x)
-    n_mesh = len(mesh_x)
-
     # 构建 MESH 坐标 KD-tree 用于快速匹配
     from scipy.spatial import cKDTree
     mesh_coords = np.column_stack([mesh_x, mesh_z])

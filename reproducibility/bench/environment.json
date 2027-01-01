@@ -1,0 +1,63 @@
+{
+  "windows": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 12:58:53) [MSC v.1929 64 bit (AMD64)]",
+  "processor": "Intel(R) Core(TM) i9-14900HX",
+  "ram_MiB": 15994.91796875,
+  "package": "1.1.2",
+  "numpy": "2.3.3",
+  "meshio": "5.3.5",
+  "h5py": "3.14.0",
+  "psutil": "7.0.0",
+  "core": 6,
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "tolerance": 1e-12,
+  "order": [
+    [
+      "cube10",
+      "Ff006",
+      "eg3d004",
+      "cube16",
+      "cube24",
+      "cube32",
+      "FORGE"
+    ],
+    [
+      "FORGE",
+      "cube32",
+      "cube24",
+      "cube16",
+      "eg3d004",
+      "Ff006",
+      "cube10"
+    ],
+    [
+      "eg3d004",
+      "cube24",
+      "cube32",
+      "FORGE",
+      "cube10",
+      "cube16",
+      "Ff006"
+    ]
+  ],
+  "pre_max": 12.5,
+  "pre_pair_max": 15,
+  "pre_duration": 3,
+  "max_busy": 17.0,
+  "min_cpu": 0.94,
+  "input_format": "MSH 2.2 ASCII",
+  "pre_mem_min_MiB": 3400,
+  "precondition": "AC power. Mean system load and the sum on logical CPUs 6 and 7 are checked over the same 3 s interval before launching the worker.",
+  "filter": "AC power at both checks, system busy <= 17%, process CPU seconds divided by elapsed seconds >= 0.94.",
+  "geometry_check": "No remeshing. Before timing, compare coordinates, node indices by type, physical names, physical tags and elementary tags.",
+  "peak": "Windows peak working set of the conversion process through saving, in MiB",
+  "clock": "time.perf_counter, seconds",
+  "source_revision": "4ea623ea3258ee7a6a578a1651596ed7fd777dd0"
+}

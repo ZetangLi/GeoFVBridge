@@ -3,15 +3,14 @@
 
 from __future__ import annotations
 
-import ctypes
 import argparse
+import ctypes
 import json
 import math
 import struct
 import zlib
 from ctypes import wintypes
 from pathlib import Path
-
 
 SVG_WIDTH = 792.0
 SVG_HEIGHT = 576.0
@@ -622,7 +621,6 @@ def _co2_rich_text_width(value: str, size: float) -> float:
 
 def _write_native_pdf(plot: dict, style: dict, path: Path) -> None:
     scale = 0.5
-    page_width = SVG_WIDTH * scale
     page_height = SVG_HEIGHT * scale
     layout = _layout(plot)
     commands: list[str] = ["1 1 1 rg 0 0 396 288 re f"]

@@ -1,0 +1,226 @@
+{
+  "Ff006": {
+    "original_sha": "7eefb1b3d69a4c3f80100cda981df02d7cea0b82142816af27cd443e0ce93fc1",
+    "sha": "4bd7d9bf41b998a54c19a4809b4af513104c7890313ce1032ac240232ff31ba5",
+    "size": 341105,
+    "reference": {
+      "points": 3412,
+      "cells": 6600,
+      "faces": 10011,
+      "connections": 9789,
+      "boundaries": 222,
+      "sources": 0,
+      "materials": {
+        "RockG": 505,
+        "RockF": 2056,
+        "RockC": 385,
+        "RoESF": 1771,
+        "RockE": 928,
+        "RockD": 534,
+        "BARRI": 38,
+        "Water": 383
+      },
+      "measure_total": 3.92,
+      "dimension": 2,
+      "warnings": 1
+    },
+    "group_count": 8,
+    "original_format": "4.1 0 8"
+  },
+  "eg3d004": {
+    "original_sha": "f7b23abbc94a114245403a77b84cd5e853b92a68b8dd48cfbea91eb9857816c8",
+    "sha": "1987a42bc57e3fe9a1450ca77c4fe1a4e26bf66ee69dc0cfa928fcdf741c4607",
+    "size": 1227044,
+    "reference": {
+      "points": 4591,
+      "cells": 22111,
+      "faces": 46122,
+      "connections": 42322,
+      "boundaries": 3800,
+      "sources": 0,
+      "materials": {
+        "Rocka": 14953,
+        "Rockb": 7158
+      },
+      "measure_total": 400000000.0,
+      "dimension": 3,
+      "warnings": 1
+    },
+    "group_count": 7,
+    "original_format": "4.1 0 8"
+  },
+  "cube10": {
+    "original_sha": "4bf8f9a1bf30fefa4f604508305f896f19fc86921d64fba96b423188f680c44c",
+    "sha": "4bf8f9a1bf30fefa4f604508305f896f19fc86921d64fba96b423188f680c44c",
+    "size": 274418,
+    "reference": {
+      "points": 1331,
+      "cells": 6000,
+      "faces": 12600,
+      "connections": 11400,
+      "boundaries": 1200,
+      "sources": 0,
+      "materials": {
+        "ROCK": 6000
+      },
+      "measure_total": 1.0,
+      "dimension": 3,
+      "warnings": 0
+    },
+    "group_count": 7,
+    "original_format": "2.2 0 8"
+  },
+  "cube16": {
+    "original_sha": "91ee0f29a55894965591b7b33a8bac07428274b99797255acd0500c5a5e37f5c",
+    "sha": "91ee0f29a55894965591b7b33a8bac07428274b99797255acd0500c5a5e37f5c",
+    "size": 999580,
+    "reference": {
+      "points": 4913,
+      "cells": 24576,
+      "faces": 50688,
+      "connections": 47616,
+      "boundaries": 3072,
+      "sources": 0,
+      "materials": {
+        "ROCK": 24576
+      },
+      "measure_total": 1.0,
+      "dimension": 3,
+      "warnings": 0
+    },
+    "group_count": 7,
+    "original_format": "2.2 0 8"
+  },
+  "cube24": {
+    "original_sha": "77848f635d2950091b79c449acf61a1373dcd292c2d4b3aa1cbe932683092655",
+    "sha": "77848f635d2950091b79c449acf61a1373dcd292c2d4b3aa1cbe932683092655",
+    "size": 3879575,
+    "reference": {
+      "points": 15625,
+      "cells": 82944,
+      "faces": 169344,
+      "connections": 162432,
+      "boundaries": 6912,
+      "sources": 0,
+      "materials": {
+        "ROCK": 82944
+      },
+      "measure_total": 1.0,
+      "dimension": 3,
+      "warnings": 0
+    },
+    "group_count": 7,
+    "original_format": "2.2 0 8"
+  },
+  "cube32": {
+    "original_sha": "dde095155ae4b4711dfe670023415062a051c4a76c0ed9b9cd2bd4fe0ba81eb7",
+    "sha": "dde095155ae4b4711dfe670023415062a051c4a76c0ed9b9cd2bd4fe0ba81eb7",
+    "size": 8659891,
+    "reference": {
+      "points": 35937,
+      "cells": 196608,
+      "faces": 399360,
+      "connections": 387072,
+      "boundaries": 12288,
+      "sources": 0,
+      "materials": {
+        "ROCK": 196608
+      },
+      "measure_total": 1.0,
+      "dimension": 3,
+      "warnings": 0
+    },
+    "group_count": 7,
+    "original_format": "2.2 0 8"
+  },
+  "FORGE": {
+    "original_sha": "898cbe8c4a0b832ff41fa8c1e33688692b869d2448dba8bd1373e5559b2000e2",
+    "sha": "c2f0f927a3a303073e720d91ac315a131729ec394af3b176f72d4baa69c16bae",
+    "size": 21939808,
+    "reference": {
+      "points": 74868,
+      "cells": 404156,
+      "faces": 818629,
+      "connections": 797995,
+      "boundaries": 20634,
+      "sources": 0,
+      "materials": {
+        "MAT_F11": 18,
+        "MAT_F12": 123,
+        "MAT_F18": 342,
+        "MAT_F23": 34,
+        "MAT_MATRIX": 216223,
+        "MAT_F26": 25766,
+        "MAT_F24": 18693,
+        "MAT_F07": 23557,
+        "MAT_F21": 26173,
+        "MAT_F21+F26": 450,
+        "MAT_F24+F26": 288,
+        "MAT_F14": 25868,
+        "MAT_F07+F24": 113,
+        "MAT_F21+F24": 414,
+        "MAT_F14+F24": 378,
+        "MAT_F21+F24+F26": 6,
+        "MAT_F14+F21": 466,
+        "MAT_F14+F21+F24": 6,
+        "MAT_F14+F26": 486,
+        "MAT_F07+F26": 318,
+        "MAT_F25": 18076,
+        "MAT_F25+F26": 306,
+        "MAT_F07+F14": 400,
+        "MAT_F07+F25": 243,
+        "MAT_F07+F21": 427,
+        "MAT_F14+F25": 282,
+        "MAT_F24+F25": 84,
+        "MAT_F14+F24+F26": 6,
+        "MAT_F07+F21+F26": 6,
+        "MAT_F07+F25+F26": 6,
+        "MAT_F21+F25": 347,
+        "MAT_F19": 4460,
+        "MAT_F05": 9828,
+        "MAT_F07+F14+F25": 12,
+        "MAT_F07+F14+F21": 6,
+        "MAT_F21+F24+F25": 6,
+        "MAT_F28": 22302,
+        "MAT_F26+F28": 402,
+        "MAT_F13": 4120,
+        "MAT_F05+F19": 18,
+        "MAT_F05+F25": 267,
+        "MAT_F05+F28": 205,
+        "MAT_F25+F28": 347,
+        "MAT_F05+F21": 156,
+        "MAT_F14+F28": 402,
+        "MAT_F07+F14+F26": 6,
+        "MAT_F21+F25+F26": 12,
+        "MAT_F21+F28": 348,
+        "MAT_F14+F25+F26": 6,
+        "MAT_F14+F26+F28": 6,
+        "MAT_F07+F13": 120,
+        "MAT_F05+F25+F28": 6,
+        "MAT_F21+F25+F28": 6,
+        "MAT_F05+F21+F28": 6,
+        "MAT_F14+F21+F25": 6,
+        "MAT_F07+F21+F25": 6,
+        "MAT_F14+F25+F28": 6,
+        "MAT_F25+F26+F28": 6,
+        "MAT_F05+F14": 150,
+        "MAT_F13+F28": 78,
+        "MAT_F17": 738,
+        "MAT_F13+F17": 68,
+        "MAT_F05+F21+F25": 10,
+        "MAT_F05+F14+F25": 12,
+        "MAT_F17+F28": 26,
+        "MAT_F13+F17+F28": 12,
+        "MAT_F17+F25": 18,
+        "MAT_F05+F17": 24,
+        "MAT_F17+F26": 26,
+        "MAT_F13+F26": 18
+      },
+      "measure_total": 125.0,
+      "dimension": 3,
+      "warnings": 108762
+    },
+    "group_count": 76,
+    "original_format": "4.1 1 8"
+  }
+}
